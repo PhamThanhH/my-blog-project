@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #e5e7eb;
+  font-family: 'Inter', sans-serif;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;   
+  align-items: flex-start;
+  gap: 14px;                
+  margin-bottom: 40px;
+}
+
+.btn-primary {
+  font-size: 14px;
+  padding: 8px 14px;
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+
+.btn-primary {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.post-card {
+  background: #020617;
+  border-radius: 14px;
+  padding: 24px;
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  transition: all 0.25s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  background: #020617;
+}
+
+.post-card h2 {
+  font-size: 22px;
+  color: #38bdf8;
+  margin-bottom: 6px;
+}
+
+.post-date {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 14px;
+}
+
+.post-preview {
+  color: #cbd5f5;
+  font-size: 15px;
+}
+
+.tags {
+  margin-top: 16px;
+}
+
+.tags span {
+  background: #1e293b;
+  color: #93c5fd;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+.post-actions {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  gap: 8px;
+}
+
+.btn-edit {
+  background: #2563eb;
+  color: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-delete {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
